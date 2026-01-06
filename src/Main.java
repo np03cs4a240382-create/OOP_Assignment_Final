@@ -1,5 +1,14 @@
 public class Main {
     public static void main(String[] args) {
-        System.out.println("Student Management System");
+        Patient p = new Patient("John", 30);
+        Doctor d = new Doctor("Dr. Smith", 45);
+        Appointment a = new Appointment("2026-01-10", "10:00 AM");
+        Treatment t = new Treatment("Medication");
+
+        p.bookAppointment(a);
+        d.prescribeTreatment(p, t);
+
+        a.viewAppointmentDetails();
+        t.viewTreatmentDetails();
     }
 }
