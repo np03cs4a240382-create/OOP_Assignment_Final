@@ -1,7 +1,7 @@
 public class Main {
     public static void main(String[] args) {
-        Patient p = new Patient("John", 30);
-        Doctor d = new Doctor("Dr. Smith", 45);
+        Patient p = new Patient("Nishan", 25);
+        Doctor d = new Doctor("Dr. saugat", 35);
         Appointment a = new Appointment("2026-01-10", "10:00 AM");
         Treatment t = new Treatment("Medication");
 
